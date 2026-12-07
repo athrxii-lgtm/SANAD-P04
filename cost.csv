@@ -1,0 +1,4 @@
+model,normalization,train_seconds_mean,train_seconds_total,gpu_mem_gb_peak,runs,infer_examples_per_s
+arabert,norm,2354.88,9419.52,0.0,4,6.3
+tfidf_lr,norm,6.74,80.84,0.0,12,3890.3
+tfidf_lr,raw,6.75,80.94,0.0,12,3947.4

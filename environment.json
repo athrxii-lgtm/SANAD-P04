@@ -1,0 +1,7 @@
+{
+  "python": "3.11.9",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.56.2",
+  "sklearn": "1.7.1",
+  "device": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+}

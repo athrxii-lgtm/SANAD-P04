@@ -1,0 +1,43 @@
+{
+  "WORK_DIR": "C:\\Users\\i6uyf\\P04_SANAD\\work",
+  "MANUAL_ZIP": "",
+  "MENDELEY_ID": "57zpx667y9",
+  "MENDELEY_VERSION": 2,
+  "SOURCES": [
+    "AlKhaleej",
+    "AlArabiya",
+    "Akhbarona"
+  ],
+  "ALL_CATEGORIES": [
+    "Culture",
+    "Finance",
+    "Medical",
+    "Politics",
+    "Religion",
+    "Sports",
+    "Tech"
+  ],
+  "PER_CELL": 195,
+  "SPLIT_SEED": 42,
+  "MODEL_SEEDS": [
+    42
+  ],
+  "TFIDF_C_GRID": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "TFIDF_MAX_FEATURES": 50000,
+  "ARABERT_NAME": "aubmindlab/bert-base-arabertv02",
+  "MAX_LEN": 128,
+  "BATCH_SIZE": 16,
+  "EPOCHS": 2,
+  "LR": 2e-05,
+  "WARMUP_RATIO": 0.1,
+  "WEIGHT_DECAY": 0.01,
+  "RUN_ARABERT": true,
+  "RUN_ARABERT_ABLATION": false,
+  "ARABERT_SPLITS": "all",
+  "N_BOOTSTRAP": 1000,
+  "N_ERRORS": 40
+}

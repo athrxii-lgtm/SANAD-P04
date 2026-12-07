@@ -1,0 +1,7 @@
+held_out,model,errors,top
+AlKhaleej,arabert,200,"Medical->Finance (84), Tech->Finance (64), Culture->Politics (9)"
+AlKhaleej,tfidf_lr,243,"Medical->Finance (88), Tech->Finance (81), Medical->Politics (14)"
+AlArabiya,arabert,80,"Finance->Tech (35), Medical->Politics (9), Finance->Medical (6)"
+AlArabiya,tfidf_lr,116,"Finance->Tech (37), Finance->Politics (21), Culture->Politics (10)"
+Akhbarona,arabert,166,"Finance->Politics (68), Finance->Tech (19), Tech->Medical (15)"
+Akhbarona,tfidf_lr,210,"Finance->Politics (47), Politics->Culture (24), Finance->Tech (22)"

@@ -1,0 +1,8 @@
+﻿,Akhbarona,AlArabiya,AlKhaleej,Total
+Misleading keyword or entity,1,1,2,4
+Gold label looks wrong or inconsistent,4,2,2,8
+"Clear text, model simply wrong",2,4,2,8
+Real topic overlap (text is about two topics),7,6,1,14
+Publisher-specific category definition,0,0,7,7
+Text too short or empty,0,1,0,1
+Total,14,14,14,42

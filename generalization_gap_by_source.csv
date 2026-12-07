@@ -1,0 +1,10 @@
+model,normalization,split,seen_mean,unseen_mean,gap_mean,gap_std
+arabert,norm,loso_Akhbarona,0.9602,0.8506,0.1096,
+arabert,norm,loso_AlArabiya,0.9399,0.9304,0.0095,
+arabert,norm,loso_AlKhaleej,0.9396,0.8315,0.1081,
+tfidf_lr,norm,loso_Akhbarona,0.9546,0.8172,0.1374,0.0
+tfidf_lr,norm,loso_AlArabiya,0.9342,0.8994,0.0349,0.0
+tfidf_lr,norm,loso_AlKhaleej,0.9176,0.7905,0.127,0.0
+tfidf_lr,raw,loso_Akhbarona,0.9517,0.8152,0.1365,0.0
+tfidf_lr,raw,loso_AlArabiya,0.9256,0.8868,0.0387,0.0
+tfidf_lr,raw,loso_AlKhaleej,0.9147,0.7963,0.1184,0.0

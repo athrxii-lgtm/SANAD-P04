@@ -1,0 +1,9 @@
+{
+  "articles_read": 195174,
+  "missing_label": 0,
+  "empty_or_tiny_texts_removed": 132,
+  "duplicates_removed": 890,
+  "same_text_different_label_removed": 68,
+  "same_text_in_two_publishers_removed": 0,
+  "articles_after_cleaning": 194084
+}

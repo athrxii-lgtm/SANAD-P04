@@ -1,0 +1,6 @@
+test_part,,seen_test,seen_test,unseen_test,unseen_test,gap,gap
+,,mean,std,mean,std,mean,std
+model,normalization,,,,,,
+arabert,norm,0.9465,,0.8708,,0.0757,
+tfidf_lr,norm,0.9355,0.0,0.8357,0.0,0.0998,0.0
+tfidf_lr,raw,0.9307,0.0,0.8328,0.0,0.0979,0.0

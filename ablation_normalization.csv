@@ -1,0 +1,8 @@
+model,split,test_part,mean,std
+tfidf_lr,loso_Akhbarona,seen_test,0.0029,0.0
+tfidf_lr,loso_Akhbarona,unseen_test,0.002,0.0
+tfidf_lr,loso_AlArabiya,seen_test,0.0087,0.0
+tfidf_lr,loso_AlArabiya,unseen_test,0.0125,0.0
+tfidf_lr,loso_AlKhaleej,seen_test,0.0029,0.0
+tfidf_lr,loso_AlKhaleej,unseen_test,-0.0058,0.0
+tfidf_lr,random,test,0.0018,0.0
