@@ -1,3 +1,6 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/athrxii-lgtm/SANAD-P04/blob/main/P04_SANAD_CrossPublisher.ipynb)
+
+
 # P04 — Cross-Publisher Generalization in Arabic News Topic Classification
 
 AI-6302 NLP course project. The project compares TF-IDF + Logistic Regression with fine-tuned AraBERT on SANAD, using two kinds of split:
